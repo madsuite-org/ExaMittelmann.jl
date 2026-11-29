@@ -45,8 +45,8 @@ madnlp(g)
 
 The benchmark instances are also published as one compiled shared library implementing the
 [cnlp ABI](https://cnlplib.madsuite.org), with CPU and CUDA evaluation and no Julia needed to
-use it. It holds the instances scored in the benchmark table with at most 100,000 variables,
-except `WM_CFy`, whose buffered subexpressions `juliac --trim` does not compile (41 of the 47).
+use it. It holds the 47 instances scored in the benchmark table; the CUDA tier has 46 of
+them, without `WM_CFy`, since device evaluation does not take buffered subexpressions.
 Each instance is a fixed model, with its data compiled in. Each push to `main` updates the
 `nightly` release, and each registered version gets its own release:
 
