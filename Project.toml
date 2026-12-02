@@ -33,12 +33,12 @@ PrecompileTools = "1"
 julia = "1.11"
 
 [sources]
-# `read_core` (madsuite-org/ExaModels.jl#379) is in no release yet, and compiling `WM_CFy`
-# needs madsuite-org/ExaModels.jl#385; these pins follow that branch until it merges, and become
-# `ExaModelsIO = "0.1.2"` once registered. ExaModels comes from the same checkout,
-# since ExaModelsIO takes it from there (`path = ".."`).
-ExaModels = {url = "https://github.com/madsuite-org/ExaModels.jl", rev = "031f94176890f20b7848e04e000f1b93aa876e8f"}
-ExaModelsIO = {url = "https://github.com/madsuite-org/ExaModels.jl", subdir = "ExaModelsIO", rev = "031f94176890f20b7848e04e000f1b93aa876e8f"}
+# `read_core` (madsuite-org/ExaModels.jl#379) is in no release yet; ExaModels main also has
+# trim-safe buffered subexpressions (#385) and buffered subexpressions on the CUDA tier (#387),
+# which `WM_CFy` needs. ExaModels comes from the same checkout as ExaModelsIO, which takes it
+# from there (`path = ".."`).
+ExaModels = {url = "https://github.com/madsuite-org/ExaModels.jl", rev = "79e8e2fab49e786b742e1ad212c39258d6440720"}
+ExaModelsIO = {url = "https://github.com/madsuite-org/ExaModels.jl", subdir = "ExaModelsIO", rev = "79e8e2fab49e786b742e1ad212c39258d6440720"}
 
 [extras]
 NLPModels = "a4795742-8479-5a88-8948-cc11e1c8c1a6"
