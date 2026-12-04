@@ -55,7 +55,7 @@ cnlp install mittelmann@nightly    # the latest build of main (https://cnlplib.m
 cnlp solve @mittelmann:clnlbeam
 ```
 
-From Julia, through [CNLPLib.jl](https://github.com/madsuite-org/CNLPLib.jl):
+From Julia, through [CNLPLib.jl](https://github.com/madsuite-org/cnlplib/tree/main/interfaces/CNLPLib.jl):
 
 ```julia
 using CNLPLib, MadNLP
