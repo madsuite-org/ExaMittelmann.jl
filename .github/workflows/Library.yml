@@ -18,6 +18,6 @@ jobs:
       name: mittelmann
       chunks: "9"
       # ExaModelsCompiler from the ExaModels.jl commit Project.toml pins
-      examodelscompiler-rev: "79e8e2fab49e786b742e1ad212c39258d6440720"
+      examodelscompiler-rev: "2bd8054526b39312b7555f323112b311b0e772ac"
     permissions:
       contents: write
