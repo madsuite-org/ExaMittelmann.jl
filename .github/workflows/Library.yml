@@ -15,10 +15,9 @@ on:
 
 jobs:
   library:
-    uses: madsuite-org/cnlplib/.github/workflows/library.yml@ci-robust
+    uses: madsuite-org/cnlplib/.github/workflows/library.yml@main
     with:
       name: mittelmann
-      cnlplib-ref: ci-robust
       chunks: "9"
       # ExaModelsCompiler from the ExaModels.jl commit Project.toml pins
       examodelscompiler-rev: "2bd8054526b39312b7555f323112b311b0e772ac"
